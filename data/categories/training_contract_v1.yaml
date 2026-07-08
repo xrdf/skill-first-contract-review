@@ -1,0 +1,22 @@
+category_id: training_contract
+version: v1
+skill_version: v0
+category_name: 培训类合同
+aliases:
+- 培训类合同
+- 培训合同
+- 培训服务协议
+classification_description: 培训类合同是委托方委托培训方提供专业培训服务的协议。
+contract_description: 培训类合同是委托方委托培训方提供专业培训服务的协议。
+major_terms: 培训机构资质、培训内容课程讲师、费用支付方式、双方权利义务、知识产权归属、违约责任、争议管辖。
+classification_keywords:
+- 培训课程
+- 讲师
+- 培训机构
+- 课时
+- 培训服务
+- 课程安排
+- 培训费用
+- 知识产权归属
+review_enabled: false
+risk_groups: []

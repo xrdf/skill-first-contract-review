@@ -1,0 +1,299 @@
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(180deg, #f4f0e8 0%, #efe5d4 100%);
+  color: #1f2a1f;
+}
+
+.container {
+  max-width: 920px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+h1,
+h2 {
+  color: #1f4d3a;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  margin: 8px 0 0;
+  color: #655b4c;
+}
+
+.card {
+  background: #fffdf8;
+  border: 1px solid #d8cfbf;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(48, 58, 48, 0.06);
+  margin-bottom: 18px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+button {
+  width: fit-content;
+  border: 0;
+  border-radius: 999px;
+  background: #b6692b;
+  color: white;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9b8d7a;
+  cursor: wait;
+}
+
+input[type="file"] {
+  padding: 10px;
+  background: white;
+  border: 1px solid #d8cfbf;
+  border-radius: 10px;
+}
+
+.upload-card {
+  gap: 14px;
+}
+
+.upload-hint {
+  margin: 0;
+  color: #6a5e51;
+  font-size: 14px;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.selected-file {
+  color: #6a5e51;
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+.progress-card {
+  border-color: #d8b574;
+  background: linear-gradient(180deg, #fffdf8 0%, #fff8ea 100%);
+}
+
+.progress-card.is-error {
+  border-color: #c86d4f;
+  background: #fff5f1;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.progress-status {
+  margin: 8px 0 0;
+  color: #6a5e51;
+}
+
+.progress-percent {
+  min-width: 72px;
+  text-align: right;
+  font-size: 28px;
+  font-weight: 700;
+  color: #a14b1f;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  margin: 18px 0 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #eadfce;
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #b6692b 0%, #d79542 100%);
+  transition: width 0.45s ease;
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  color: #6a5e51;
+  font-size: 14px;
+}
+
+.progress-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.progress-step {
+  position: relative;
+  min-height: 48px;
+  padding: 12px 14px 12px 42px;
+  border: 1px solid #dfd5c2;
+  border-radius: 12px;
+  background: #f9f4ea;
+  color: #6a5e51;
+}
+
+.progress-step::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  border: 2px solid #c3b49c;
+  background: transparent;
+}
+
+.progress-step.is-active {
+  border-color: #d8b574;
+  background: #fff3db;
+  color: #5a3c17;
+}
+
+.progress-step.is-active::before {
+  border-color: #b6692b;
+  background: #b6692b;
+  box-shadow: 0 0 0 4px rgba(182, 105, 43, 0.14);
+}
+
+.progress-step.is-done {
+  border-color: #99b4a3;
+  background: #eef7f1;
+  color: #24513e;
+}
+
+.progress-step.is-done::before {
+  border-color: #2f7a58;
+  background: #2f7a58;
+}
+
+.button-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  border-radius: 999px;
+  background: #b6692b;
+  color: #fff;
+  padding: 10px 18px;
+  text-decoration: none;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.summary-item {
+  background: #f7f2e8;
+  border: 1px solid #dfd5c2;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.summary-label {
+  font-size: 13px;
+  color: #7b6f60;
+}
+
+.summary-value {
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #22382d;
+}
+
+.risk-text {
+  color: #a14b1f;
+}
+
+.finding-card {
+  padding: 18px 0;
+  border-top: 1px solid #eadfce;
+}
+
+.finding-card:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.finding-title {
+  margin: 0 0 10px;
+  color: #a14b1f;
+}
+
+.finding-status {
+  color: #1f4d3a;
+}
+
+.finding-block {
+  margin: 12px 0;
+  border: 1px solid #d8b574;
+  background: #fff8ea;
+}
+
+.finding-label {
+  padding: 10px 12px;
+  background: #f4e4bf;
+  color: #6e4b18;
+  font-weight: 700;
+}
+
+.finding-content {
+  padding: 12px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+a {
+  color: #b6692b;
+}
+
+@media (max-width: 680px) {
+  .progress-header,
+  .progress-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .progress-percent {
+    min-width: auto;
+    text-align: left;
+  }
+}

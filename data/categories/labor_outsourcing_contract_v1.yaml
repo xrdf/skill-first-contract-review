@@ -1,0 +1,22 @@
+category_id: labor_outsourcing_contract
+version: v1
+skill_version: v0
+category_name: 劳务外包合同
+aliases:
+- 劳务外包合同
+- 劳务外包协议
+- 劳务承包合同
+classification_description: 劳务外包合同是委托方将某项目或服务整体外包给外包公司的协议。
+contract_description: 劳务外包合同是委托方将某项目或服务整体外包给外包公司的协议。
+major_terms: 外包资质、标的质量标准、结算方式、外包公司对劳动者管理责任、验收标准、违约责任、争议管辖。
+classification_keywords:
+- 劳务外包
+- 外包公司
+- 劳动者管理
+- 结算方式
+- 验收标准
+- 项目外包
+- 用工管理
+- 外包资质
+review_enabled: false
+risk_groups: []

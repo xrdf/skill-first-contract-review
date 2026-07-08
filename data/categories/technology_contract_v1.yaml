@@ -1,0 +1,21 @@
+category_id: technology_contract
+version: v1
+skill_version: v0
+category_name: 技术类合同
+aliases:
+- 技术类合同
+- 技术合同
+classification_description: 技术类合同是以技术开发、转让、许可、咨询、服务等为标的的协议。
+contract_description: 技术类合同是以技术开发、转让、许可、咨询、服务等为标的的协议。
+major_terms: 项目名称、合同标的、履行计划、进度期限地点、保密义务、技术成果归属和收益分配、验收标准方式、价款报酬及支付、违约责任、争议管辖。
+classification_keywords:
+- 技术成果
+- 技术转让
+- 技术许可
+- 验收标准
+- 成果归属
+- 收益分配
+- 保密义务
+- 技术服务
+review_enabled: false
+risk_groups: []

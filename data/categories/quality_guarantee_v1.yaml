@@ -1,0 +1,22 @@
+category_id: quality_guarantee
+version: v1
+skill_version: v0
+category_name: 质量保函
+aliases:
+- 质量保函
+- 履约质量保证函
+- 质量保证函
+classification_description: 质量保函是银行应申请人请求向受益人出具的担保文件，承诺在货物或服务质量不符合主合同约定时，于保函金额范围内承担赔付责任。
+contract_description: 质量保函是银行应申请人请求向受益人出具的担保文件，承诺在货物或服务质量不符合主合同约定时，于保函金额范围内承担赔付责任。
+major_terms: 保函基本信息、赔付条件、转让限制、有效期、担保责任解除、争议管辖。
+classification_keywords:
+- 质量保函
+- 受益人
+- 申请人
+- 货物质量
+- 维修
+- 更换
+- 赔付责任
+- 保函金额
+review_enabled: false
+risk_groups: []

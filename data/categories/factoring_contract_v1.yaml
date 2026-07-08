@@ -1,0 +1,22 @@
+category_id: factoring_contract
+version: v1
+skill_version: v0
+category_name: 保理合同
+aliases:
+- 保理合同
+- 应收账款保理合同
+- 保理业务合同
+classification_description: 保理合同是债权人与保理人之间签订的综合金融服务合同，围绕应收账款转让、融资、管理、催收及付款担保展开。
+contract_description: 保理合同是债权人与保理人之间签订的综合金融服务合同，围绕应收账款转让、融资、管理、催收及付款担保展开。
+major_terms: 合同一般条款、业务类型、服务范围、基础交易合同情况、应收账款信息、保理融资款或服务报酬及支付方式、应收账款登记、应收账款转让通知、保理专户。
+classification_keywords:
+- 保理人
+- 应收账款
+- 基础交易
+- 保理融资
+- 回款路径
+- 保理专户
+- 转让通知
+- 付款担保
+review_enabled: false
+risk_groups: []

@@ -1,0 +1,22 @@
+category_id: advertising_publication_contract
+version: v1
+skill_version: v0
+category_name: 广告发布类合同
+aliases:
+- 广告发布类合同
+- 广告发布合同
+- 媒体投放合同
+classification_description: 广告发布类合同是委托方委托广告发布者在特定媒体渠道发布广告内容的协议。
+contract_description: 广告发布类合同是委托方委托广告发布者在特定媒体渠道发布广告内容的协议。
+major_terms: 发布事项、样稿件带、编排发布时间、费用及支付方式、发布监督、违约责任、知识产权归属、安全条款、争议管辖。
+classification_keywords:
+- 广告发布
+- 媒体渠道
+- 投放位置
+- 发布时间
+- 样稿
+- 漏发错发
+- 发布监督
+- 投放费用
+review_enabled: false
+risk_groups: []

@@ -1,0 +1,34 @@
+category_id: fund_supervision
+version: v1
+skill_version: v0
+category_name: 资金监管类协议
+aliases:
+  - 资金监管协议
+  - 资金监管类协议
+  - 监管账户协议
+classification_description: >
+  适用于围绕监管账户、监管资金划付条件、监管职责、触发条件和支付流程作出约定的资金监管类协议。
+contract_description: >
+  适用于围绕监管账户、监管资金划付条件、监管职责、触发条件和支付流程作出约定的资金监管类协议。
+major_terms: >
+  监管主体职责边界、监管账户、划款触发条件、支付依据、材料要求和支付流程。
+classification_keywords:
+  - 监管账户
+  - 监管资金
+  - 划付条件
+  - 支付依据
+  - 监管方
+review_enabled: false
+risk_groups:
+  - group_id: supervision_subject
+    group_name: 监管主体与职责
+    risk_points:
+      - name: 监管主体职责边界
+        review_focus: 核查监管方、委托方、受益方的职责分工和权责边界是否明确。
+  - group_id: supervision_fund_flow
+    group_name: 监管资金流转
+    risk_points:
+      - name: 监管账户与划付条件
+        review_focus: 核查监管账户、划款触发条件、支付依据和审批链是否明确。
+      - name: 支付凭证与付款依据
+        review_focus: 核查支付通知、付款依据、材料要求和独立性表述是否完整。

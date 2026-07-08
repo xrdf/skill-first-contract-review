@@ -1,0 +1,23 @@
+category_id: syndicated_loan_front_docs
+version: v1
+skill_version: v0
+category_name: 银团贷款前端文件
+aliases:
+- 银团贷款前端文件
+- 银团贷款委托书
+- 银团贷款邀请函
+- 信息备忘录
+classification_description: 银团贷款前端文件是银团贷款项目启动阶段的法律与商业文件集合，用于确立贷款安排框架、推动银团组建并保障信息真实性。
+contract_description: 银团贷款前端文件是银团贷款项目启动阶段的法律与商业文件集合，用于确立贷款安排框架、推动银团组建并保障信息真实性。
+major_terms: 合同主体适格性、银团背景与利益冲突、银团贷款委托书、银团贷款邀请函、信息备忘录真实性确认。
+classification_keywords:
+- 银团贷款
+- 委托书
+- 邀请函
+- 信息备忘录
+- 牵头行
+- 代理行
+- 银团组建
+- 利益冲突
+review_enabled: false
+risk_groups: []

@@ -1,0 +1,22 @@
+category_id: bid_bond
+version: v1
+skill_version: v0
+category_name: 投标保函
+aliases:
+- 投标保函
+- 投标保证函
+- 投标担保函
+classification_description: 投标保函是不可撤销的独立保函，独立于招标文件、投标文件及其他协议，开立人仅依据保函载明条件处理索赔请求。
+contract_description: 投标保函是不可撤销的独立保函，独立于招标文件、投标文件及其他协议，开立人仅依据保函载明条件处理索赔请求。
+major_terms: 保函基本信息、赔付条件、转让限制、有效期、担保责任解除、争议管辖、生效条款、其他约定。
+classification_keywords:
+- 投标人
+- 招标人
+- 投标保函
+- 不可撤销
+- 赔付条件
+- 担保责任解除
+- 有效期
+- 投标文件
+review_enabled: false
+risk_groups: []

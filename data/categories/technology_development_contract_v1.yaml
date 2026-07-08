@@ -1,0 +1,21 @@
+category_id: technology_development_contract
+version: v1
+skill_version: v0
+category_name: 技术开发类合同
+aliases:
+- 技术开发类合同
+- 技术开发合同
+classification_description: 技术开发类合同是委托方委托受托方进行新技术、新产品、新材料等研究开发活动的协议。
+contract_description: 技术开发类合同是委托方委托受托方进行新技术、新产品、新材料等研究开发活动的协议。
+major_terms: 开发内容指标、费用支付方式、开发期限、知识产权归属、相互配合义务、成果交付验收、培训运维、违约责任、争议管辖。
+classification_keywords:
+- 技术开发
+- 开发内容
+- 研发
+- 成果交付
+- 知识产权归属
+- 开发期限
+- 新产品
+- 新材料
+review_enabled: false
+risk_groups: []

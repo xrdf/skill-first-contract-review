@@ -1,0 +1,21 @@
+category_id: syndicated_loan_guarantee_contract
+version: v1
+skill_version: v0
+category_name: 银团贷款担保合同
+aliases:
+- 银团贷款担保合同
+- 银团保证合同
+- 银团贷款担保协议
+classification_description: 银团贷款担保合同是担保人为银团贷款主合同项下全部债务提供连带责任担保的法律文书。
+contract_description: 银团贷款担保合同是担保人为银团贷款主合同项下全部债务提供连带责任担保的法律文书。
+major_terms: 担保范围、担保期间、保证责任、追偿权限制、与主合同一致的管辖条款。
+classification_keywords:
+- 银团贷款担保
+- 担保范围
+- 担保期间
+- 保证责任
+- 连带责任
+- 追偿权
+- 主合同一致
+review_enabled: false
+risk_groups: []

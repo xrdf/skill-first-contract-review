@@ -1,0 +1,21 @@
+category_id: technology_consulting_contract
+version: v1
+skill_version: v0
+category_name: 技术咨询类合同
+aliases:
+- 技术咨询类合同
+- 技术咨询合同
+classification_description: 技术咨询类合同是委托方委托受托方提供特定技术领域专业咨询服务的协议。
+contract_description: 技术咨询类合同是委托方委托受托方提供特定技术领域专业咨询服务的协议。
+major_terms: 咨询事项及成果要求、评价标准和验收方式、知识产权归属、费用标准及支付、违约责任、风险承担、争议管辖。
+classification_keywords:
+- 技术咨询
+- 咨询事项
+- 咨询报告
+- 评价标准
+- 风险承担
+- 验收方式
+- 咨询费用
+- 专业咨询服务
+review_enabled: false
+risk_groups: []

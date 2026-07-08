@@ -1,0 +1,23 @@
+category_id: general_service_contract
+version: v1
+skill_version: v0
+category_name: 服务类合同
+aliases:
+- 服务类合同
+- 服务合同
+- 物业服务合同
+- 保洁服务合同
+classification_description: 服务类合同是委托方委托服务方提供保管、物业、保洁等日常服务的协议。
+contract_description: 服务类合同是委托方委托服务方提供保管、物业、保洁等日常服务的协议。
+major_terms: 服务范围、内容、期限、质量评判标准、费用范围支付、禁止分包转包、人员管理责任、违约责任、争议管辖。
+classification_keywords:
+- 服务范围
+- 服务内容
+- 物业服务
+- 保洁服务
+- 服务期限
+- 服务标准
+- 人员管理
+- 分包转包
+review_enabled: false
+risk_groups: []

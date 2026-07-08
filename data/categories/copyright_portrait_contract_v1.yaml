@@ -1,0 +1,23 @@
+category_id: copyright_portrait_contract
+version: v1
+skill_version: v0
+category_name: 涉及著作权、肖像权类合同
+aliases:
+- 涉及著作权、肖像权类合同
+- 著作权许可合同
+- 肖像权授权合同
+- 肖像使用协议
+classification_description: 涉及著作权、肖像权类合同是约定使用他人作品著作权或肖像权等无形资产的协议。
+contract_description: 涉及著作权、肖像权类合同是约定使用他人作品著作权或肖像权等无形资产的协议。
+major_terms: 主体适格、权利归属、使用许可范围期限、侵权责任、肖像授权许可、合同解除、违约责任、争议管辖。
+classification_keywords:
+- 著作权
+- 肖像权
+- 授权许可
+- 许可范围
+- 使用期限
+- 作品
+- 侵权责任
+- 无形资产
+review_enabled: false
+risk_groups: []

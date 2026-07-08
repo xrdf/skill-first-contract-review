@@ -1,0 +1,22 @@
+category_id: security_service_contract
+version: v1
+skill_version: v0
+category_name: 安保服务类合同
+aliases:
+- 安保服务类合同
+- 安保服务合同
+- 保安服务合同
+classification_description: 安保服务类合同是委托方委托专业保安机构提供安全保卫服务的协议。
+contract_description: 安保服务类合同是委托方委托专业保安机构提供安全保卫服务的协议。
+major_terms: 安保服务内容和标准、费用支付、双方权利义务、违约责任、合同变更解除、争议管辖。
+classification_keywords:
+- 安保服务
+- 保安服务
+- 安全保卫
+- 巡逻
+- 值守
+- 安保人员
+- 服务标准
+- 应急处置
+review_enabled: false
+risk_groups: []

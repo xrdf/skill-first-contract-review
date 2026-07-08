@@ -1,0 +1,22 @@
+category_id: agency_contract
+version: v1
+skill_version: v0
+category_name: 代理类合同
+aliases:
+- 代理类合同
+- 代理合同
+- 委托代理协议
+classification_description: 代理类合同是委托方委托代理人代为处理特定商务事务的协议。
+contract_description: 代理类合同是委托方委托代理人代为处理特定商务事务的协议。
+major_terms: 代理事项和权限范围、代理期限、代理费用计算方式、双方权利义务、知识产权保护、保密条款、违约责任、争议管辖。
+classification_keywords:
+- 代理人
+- 委托方
+- 代理权限
+- 代理事项
+- 代理期限
+- 代理费用
+- 商务事务
+- 授权范围
+review_enabled: false
+risk_groups: []

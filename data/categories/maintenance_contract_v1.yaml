@@ -1,0 +1,23 @@
+category_id: maintenance_contract
+version: v1
+skill_version: v0
+category_name: 维保类合同
+aliases:
+- 维保类合同
+- 维保合同
+- 维护保养合同
+- 维修保养合同
+classification_description: 维保类合同是委托方委托专业机构对设备设施提供日常维护保养和维修服务的协议。
+contract_description: 维保类合同是委托方委托专业机构对设备设施提供日常维护保养和维修服务的协议。
+major_terms: 维保物概况及地址、维保内容范围频率标准、维保期限、费用范围及支付方式、双方权利义务、配件更换规定、违约责任、争议管辖。
+classification_keywords:
+- 维保
+- 维护保养
+- 配件更换
+- 维保期限
+- 故障维修
+- 巡检
+- 维修服务
+- 设备设施
+review_enabled: false
+risk_groups: []

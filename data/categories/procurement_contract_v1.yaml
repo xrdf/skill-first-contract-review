@@ -1,0 +1,22 @@
+category_id: procurement_contract
+version: v1
+skill_version: v0
+category_name: 采购类合同
+aliases:
+- 采购类合同
+- 采购合同
+- 货物采购合同
+classification_description: 采购类合同是约定一方支付价款获取货物所有权的协议。
+contract_description: 采购类合同是约定一方支付价款获取货物所有权的协议。
+major_terms: 合同当事人、标的物名称规格数量质量、价款及支付方式、交货验收保修、违约责任、争议管辖。
+classification_keywords:
+- 采购合同
+- 标的物
+- 交货
+- 验收
+- 保修
+- 价款
+- 数量
+- 规格型号
+review_enabled: false
+risk_groups: []

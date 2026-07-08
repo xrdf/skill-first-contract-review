@@ -1,0 +1,35 @@
+category_id: technology_service_outsourcing_contract
+version: v1
+skill_version: v0
+category_name: 技术服务外包合同
+aliases:
+- 技术服务外包合同
+- 技术外包合同
+- IT服务外包合同
+- AI服务协议
+- 人工智能服务协议
+- 大模型服务协议
+- 技术支持服务协议
+classification_description: 技术服务外包合同是委托方将信息技术服务等专业工作外包给服务公司的协议。
+contract_description: 技术服务外包合同是委托方将信息技术服务等专业工作外包给服务公司的协议。
+major_terms: 服务资质范围、服务内容与业务场景、质量评判标准、结算方式、费用支付、禁止分包转包、知识产权归属、人员管理责任、培训运维、违约责任、争议管辖。
+classification_keywords:
+- 技术服务外包
+- 信息技术服务
+- 人工智能大模型服务
+- AI服务
+- 大模型服务
+- 智能体
+- Agent
+- 技术支持
+- 功能模块
+- 业务场景
+- 培训运维
+- 分包转包
+- 服务资质
+- 结算方式
+- 驻场人员
+- 人员管理
+- 外包服务
+review_enabled: false
+risk_groups: []

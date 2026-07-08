@@ -1,0 +1,22 @@
+category_id: forfaiting_master_agreement
+version: v1
+skill_version: v0
+category_name: 福费廷总协议
+aliases:
+- 福费廷总协议
+- 同业福费廷协议
+- 福费廷协议
+classification_description: 同业福费廷业务协议是双方以约定价格买卖未到期债权的协议，债权通常由金融机构承付或保付确认付款担保。
+contract_description: 同业福费廷业务协议是双方以约定价格买卖未到期债权的协议，债权通常由金融机构承付或保付确认付款担保。
+major_terms: 业务范围及币种、业务办理条件、业务办理流程、付款、声明与保证、通知与送达、法律适用与争议解决、协议生效、补充与终止。
+classification_keywords:
+- 福费廷
+- 未到期债权
+- 承付
+- 保付
+- 债权转让
+- 交易价格
+- 通知与送达
+- 业务办理流程
+review_enabled: false
+risk_groups: []

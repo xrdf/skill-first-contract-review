@@ -1,0 +1,22 @@
+category_id: syndicated_loan_master_contract
+version: v1
+skill_version: v0
+category_name: 银团贷款主合同
+aliases:
+- 银团贷款主合同
+- 银团贷款协议
+- 银团授信协议
+classification_description: 银团贷款主合同是银团成员与借款人、担保人约定贷款要素、提款条款、费用条款和限制事项的核心融资合同。
+contract_description: 银团贷款主合同是银团成员与借款人、担保人约定贷款要素、提款条款、费用条款和限制事项的核心融资合同。
+major_terms: 合同基本信息、贷款要素、提款条款、费用条款、担保条款、借款人限制事项、诉讼主体、程序性条款。
+classification_keywords:
+- 银团贷款
+- 代理行
+- 牵头行
+- 提款
+- 参与行
+- 费用条款
+- 限制事项
+- 借款人
+review_enabled: false
+risk_groups: []

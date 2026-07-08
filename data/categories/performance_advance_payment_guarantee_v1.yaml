@@ -1,0 +1,25 @@
+category_id: performance_advance_payment_guarantee
+version: v1
+skill_version: v0
+category_name: 履约保函、预付款保函
+aliases:
+- 履约保函
+- 预付款保函
+- 独立保函
+- 银行保函
+- 预付款保证函
+classification_description: 本保函为独立保函，独立于基础合同及其他任何协议，开立人仅依据保函载明条款处理索赔，不受基础合同争议影响。
+contract_description: 本保函为独立保函，独立于基础合同及其他任何协议，开立人仅依据保函载明条款处理索赔，不受基础合同争议影响。
+major_terms: 保函类型、保函主体、保函金额与币种、支付条款、保函有效期或保证期间、转让条款、争议解决、生效条款、其他约定。
+classification_keywords:
+- 独立保函
+- 保函金额
+- 受益人
+- 申请人
+- 开立人
+- 索赔
+- 见索即付
+- 有效期
+- 保证期间
+review_enabled: false
+risk_groups: []

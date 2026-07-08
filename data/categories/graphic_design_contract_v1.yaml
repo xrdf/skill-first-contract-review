@@ -1,0 +1,22 @@
+category_id: graphic_design_contract
+version: v1
+skill_version: v0
+category_name: 平面设计类合同
+aliases:
+- 平面设计类合同
+- 平面设计合同
+- 视觉设计合同
+classification_description: 平面设计类合同是委托方委托受托方进行视觉设计、图形创作等平面设计工作的协议。
+contract_description: 平面设计类合同是委托方委托受托方进行视觉设计、图形创作等平面设计工作的协议。
+major_terms: 需求说明及风格要求、工作计划及交付成果、验收修改程序、分阶段价款支付、素材侵权责任、知识产权归属、保密约定、争议管辖。
+classification_keywords:
+- 平面设计
+- 视觉设计
+- 设计风格
+- 交付成果
+- 修改程序
+- 素材侵权
+- 著作权归属
+- 版式设计
+review_enabled: false
+risk_groups: []

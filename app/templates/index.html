@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>合同审查</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>合同审查</h1>
+      <p>当前优先支持同业借款类、同业存放类分类，类别配置可持续扩展。</p>
+      <form
+        id="review-form"
+        action="/review"
+        method="post"
+        enctype="multipart/form-data"
+        class="card upload-card"
+      >
+        <label for="file">上传合同</label>
+        <input id="file" name="file" type="file" accept=".docx" required />
+        <p class="upload-hint">仅支持 `.docx` 文件。提交后会自动进入分类、审查和报告生成流程。</p>
+        <div class="form-actions">
+          <button id="submit-button" type="submit">开始审查</button>
+          <span id="selected-file" class="selected-file">未选择文件</span>
+        </div>
+      </form>
+
+      <section id="progress-card" class="card progress-card hidden" aria-live="polite">
+        <div class="progress-header">
+          <div>
+            <h2>审查进行中</h2>
+            <p id="progress-status" class="progress-status">正在准备上传合同...</p>
+          </div>
+          <div id="progress-percent" class="progress-percent">0%</div>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div class="progress-meta">
+          <span id="progress-stage">等待开始</span>
+          <span id="progress-note">请不要关闭当前页面，完成后将自动跳转到结果页。</span>
+        </div>
+
+        <ol class="progress-steps">
+          <li id="step-upload" class="progress-step">上传合同文件</li>
+          <li id="step-parse" class="progress-step">解析合同文本</li>
+          <li id="step-classify" class="progress-step">识别合同类别</li>
+          <li id="step-review" class="progress-step">执行专属审查</li>
+          <li id="step-report" class="progress-step">生成审查报告</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>当前分类配置</h2>
+        <ul>
+          {% for category in categories %}
+          <li>
+            <strong>{{ category.category_name }}</strong>
+            <div>{{ category.contract_description }}</div>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </main>
+
+    <script>
+      (() => {
+        const form = document.getElementById("review-form");
+        const fileInput = document.getElementById("file");
+        const submitButton = document.getElementById("submit-button");
+        const selectedFile = document.getElementById("selected-file");
+        const progressCard = document.getElementById("progress-card");
+        const progressStatus = document.getElementById("progress-status");
+        const progressPercent = document.getElementById("progress-percent");
+        const progressFill = document.getElementById("progress-fill");
+        const progressStage = document.getElementById("progress-stage");
+
+        const steps = [
+          { key: "upload", percent: 18, status: "正在上传合同文件...", stage: "文件上传中" },
+          { key: "parse", percent: 36, status: "文件已上传，正在解析合同内容...", stage: "文本解析中" },
+          { key: "classify", percent: 54, status: "正在识别合同类别...", stage: "合同分类中" },
+          { key: "review", percent: 76, status: "已完成分类，正在执行专属审查...", stage: "风险审查中" },
+          { key: "report", percent: 92, status: "正在整理审查结果并生成报告...", stage: "报告生成中" },
+        ];
+
+        let stageTimer = null;
+        let currentStepIndex = -1;
+
+        const setProgress = (percent, status, stage) => {
+          progressPercent.textContent = `${percent}%`;
+          progressFill.style.width = `${percent}%`;
+          progressStatus.textContent = status;
+          progressStage.textContent = stage;
+        };
+
+        const activateStep = (stepKey) => {
+          for (const step of steps) {
+            const node = document.getElementById(`step-${step.key}`);
+            node.classList.remove("is-active", "is-done");
+          }
+
+          const activeIndex = steps.findIndex((item) => item.key === stepKey);
+          steps.forEach((step, index) => {
+            const node = document.getElementById(`step-${step.key}`);
+            if (index < activeIndex) {
+              node.classList.add("is-done");
+            } else if (index === activeIndex) {
+              node.classList.add("is-active");
+            }
+          });
+        };
+
+        const startStageLoop = () => {
+          currentStepIndex = 0;
+          const applyCurrentStep = () => {
+            const step = steps[Math.min(currentStepIndex, steps.length - 1)];
+            activateStep(step.key);
+            setProgress(step.percent, step.status, step.stage);
+          };
+
+          applyCurrentStep();
+          stageTimer = window.setInterval(() => {
+            if (currentStepIndex < steps.length - 1) {
+              currentStepIndex += 1;
+              applyCurrentStep();
+            }
+          }, 2600);
+        };
+
+        const finishProgress = () => {
+          if (stageTimer) {
+            window.clearInterval(stageTimer);
+          }
+          activateStep("report");
+          document.getElementById("step-report").classList.add("is-done");
+          setProgress(100, "审查完成，正在跳转结果页...", "即将进入结果页");
+        };
+
+        const failProgress = (message) => {
+          if (stageTimer) {
+            window.clearInterval(stageTimer);
+          }
+          submitButton.disabled = false;
+          submitButton.textContent = "重新开始审查";
+          progressCard.classList.remove("hidden");
+          progressCard.classList.add("is-error");
+          progressStatus.textContent = message;
+          progressStage.textContent = "本次任务未完成";
+        };
+
+        fileInput.addEventListener("change", () => {
+          selectedFile.textContent = fileInput.files?.[0]?.name || "未选择文件";
+        });
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+
+          if (!fileInput.files || fileInput.files.length === 0) {
+            failProgress("请先选择一个 .docx 文件。");
+            return;
+          }
+
+          const formData = new FormData(form);
+          const xhr = new XMLHttpRequest();
+
+          progressCard.classList.remove("hidden", "is-error");
+          submitButton.disabled = true;
+          submitButton.textContent = "审查中...";
+
+          xhr.open("POST", form.action, true);
+
+          xhr.upload.addEventListener("progress", (uploadEvent) => {
+            if (!uploadEvent.lengthComputable) {
+              return;
+            }
+            const percent = Math.min(18, Math.max(5, Math.round((uploadEvent.loaded / uploadEvent.total) * 18)));
+            activateStep("upload");
+            setProgress(percent, "正在上传合同文件...", "文件上传中");
+          });
+
+          xhr.addEventListener("loadstart", () => {
+            startStageLoop();
+          });
+
+          xhr.addEventListener("load", () => {
+            if (xhr.status >= 200 && xhr.status < 400) {
+              finishProgress();
+              const targetUrl = xhr.responseURL || xhr.getResponseHeader("Location");
+              window.setTimeout(() => {
+                if (targetUrl) {
+                  window.location.href = targetUrl;
+                } else {
+                  window.location.reload();
+                }
+              }, 600);
+              return;
+            }
+            failProgress(`审查失败：服务返回 ${xhr.status}。请稍后重试。`);
+          });
+
+          xhr.addEventListener("error", () => {
+            failProgress("审查失败：网络或服务异常，请稍后重试。");
+          });
+
+          xhr.addEventListener("timeout", () => {
+            failProgress("审查超时：当前合同处理时间较长，请稍后重试。");
+          });
+
+          xhr.send(formData);
+        });
+      })();
+    </script>
+  </body>
+</html>

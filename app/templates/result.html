@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>审查结果</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1>合同审查结果</h1>
+          <p class="hero-subtitle">结果目录：{{ run_id }}</p>
+        </div>
+        <a class="button-link" href="/results/{{ run_id }}/report">下载 DOCX 报告</a>
+      </section>
+
+      <section class="card">
+        <h2>审查概览</h2>
+        <div class="summary-grid">
+          <div class="summary-item">
+            <div class="summary-label">合同类别</div>
+            <div class="summary-value">{{ review_summary.category_name }}</div>
+          </div>
+          <div class="summary-item">
+            <div class="summary-label">总体风险</div>
+            <div class="summary-value risk-text">{{ risk_level_label }}</div>
+          </div>
+          <div class="summary-item">
+            <div class="summary-label">命中标准风险点</div>
+            <div class="summary-value">{{ review_summary.standard_risk_hits_count }}</div>
+          </div>
+          <div class="summary-item">
+            <div class="summary-label">信息不足项</div>
+            <div class="summary-value">{{ review_summary.uncertain_items_count }}</div>
+          </div>
+        </div>
+        <p><strong>总体结论：</strong>{{ review_summary.overall_conclusion }}</p>
+      </section>
+
+      <section class="card">
+        <h2>分类结果</h2>
+        <p><strong>命中类别：</strong>{{ classification.category_name }}</p>
+        <p><strong>置信度：</strong>{{ classification.confidence }}</p>
+        <p><strong>分类理由：</strong>{{ classification.reason }}</p>
+        <h3>备选类别</h3>
+        <ul>
+          {% for candidate in classification.candidates %}
+          <li>
+            <strong>{{ candidate.category_name }}</strong>：{{ candidate.reason }}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>逐项审查结果</h2>
+        {% if findings %}
+          {% for finding in findings %}
+          <article class="finding-card">
+            <h3 class="finding-title">{{ finding.display_index }}. {{ finding.risk_point_name }}（{{ finding.risk_level_label }}）</h3>
+            <p class="finding-status"><strong>审查状态：</strong>{{ finding.status_label }}</p>
+            <p><strong>问题描述：</strong>{{ finding.issue_description or "未提供" }}</p>
+            <div class="finding-block">
+              <div class="finding-label">原文内容</div>
+              <div class="finding-content">{{ finding.source_excerpt or "未提取到直接原文片段。" }}</div>
+            </div>
+            <p><strong>审查依据：</strong>{{ finding.review_basis or finding.review_basis_summary or "未提供" }}</p>
+            <p><strong>修改建议：</strong>{{ finding.suggestion or "暂未生成修改建议。" }}</p>
+            <p><strong>修改示例：</strong>{{ finding.example_revision or "暂无法给出可靠示例。" }}</p>
+          </article>
+          {% endfor %}
+        {% else %}
+        <p>当前没有可展示的逐项审查结果。</p>
+        {% endif %}
+      </section>
+
+      <section class="card">
+        <h2>已生成文件</h2>
+        <ul>
+          {% for file in files %}
+          <li>{{ file }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

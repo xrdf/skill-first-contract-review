@@ -1,0 +1,22 @@
+category_id: supply_chain_finance_contract
+version: v1
+skill_version: v0
+category_name: 供应链金融合同
+aliases:
+- 供应链金融合同
+- 供应链融资合同
+- 供应链合作协议
+classification_description: 供应链金融合同是围绕核心企业、上游供应商、下游经销商及金融机构之间的融资、结算、回款控制和风险缓释安排所签订的协议。
+contract_description: 供应链金融合同是围绕核心企业、上游供应商、下游经销商及金融机构之间的融资、结算、回款控制和风险缓释安排所签订的协议。
+major_terms: 参与主体、基础交易关系、融资安排、付款与回款路径、应收账款或存货控制、担保增信、违约责任、信息披露、争议解决。
+classification_keywords:
+- 供应链金融
+- 核心企业
+- 上游供应商
+- 下游经销商
+- 回款路径
+- 增信
+- 仓单
+- 应收账款
+review_enabled: false
+risk_groups: []

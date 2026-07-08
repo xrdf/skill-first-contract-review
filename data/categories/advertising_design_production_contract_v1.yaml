@@ -1,0 +1,22 @@
+category_id: advertising_design_production_contract
+version: v1
+skill_version: v0
+category_name: 广告设计制作类合同
+aliases:
+- 广告设计制作类合同
+- 广告设计制作合同
+- 广告制作合同
+classification_description: 广告设计制作类合同是委托方委托受托方进行广告创意设计和平面视频制作等工作的协议。
+contract_description: 广告设计制作类合同是委托方委托受托方进行广告创意设计和平面视频制作等工作的协议。
+major_terms: 设计制作内容及要求、制作进程、验收标准及修改程序、工作成果移交、费用范围支付、知识产权归属、保密条款、违约责任、争议管辖。
+classification_keywords:
+- 广告设计
+- 广告制作
+- 创意设计
+- 样稿确认
+- 制作进程
+- 成果移交
+- 视频制作
+- 修改程序
+review_enabled: false
+risk_groups: []

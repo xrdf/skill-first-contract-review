@@ -1,0 +1,22 @@
+category_id: canteen_operation_contract
+version: v1
+skill_version: v0
+category_name: 食堂承包类合同
+aliases:
+- 食堂承包类合同
+- 食堂承包合同
+- 餐饮承包合同
+classification_description: 食堂承包类合同是委托方将单位食堂运营管理整体承包给承包商的协议。
+contract_description: 食堂承包类合同是委托方将单位食堂运营管理整体承包给承包商的协议。
+major_terms: 承包商资质、餐费标准、用餐时间、食材选取监督、食品安全、消防安全、评价考核机制、承包期限、费用结算、风险责任划分。
+classification_keywords:
+- 食堂承包
+- 餐费标准
+- 食品安全
+- 消防安全
+- 食材
+- 用餐时间
+- 承包期限
+- 考核机制
+review_enabled: false
+risk_groups: []
