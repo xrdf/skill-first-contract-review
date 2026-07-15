@@ -1,23 +1,69 @@
 category_id: syndicated_loan_front_docs
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 银团贷款前端文件
 aliases:
-- 银团贷款前端文件
-- 银团贷款委托书
-- 银团贷款邀请函
-- 信息备忘录
-classification_description: 银团贷款前端文件是银团贷款项目启动阶段的法律与商业文件集合，用于确立贷款安排框架、推动银团组建并保障信息真实性。
-contract_description: 银团贷款前端文件是银团贷款项目启动阶段的法律与商业文件集合，用于确立贷款安排框架、推动银团组建并保障信息真实性。
-major_terms: 合同主体适格性、银团背景与利益冲突、银团贷款委托书、银团贷款邀请函、信息备忘录真实性确认。
+  - 银团贷款前端文件
+  - 银团贷款委托书
+  - 银团贷款邀请函
+  - 信息备忘录
+  - 银团贷款承诺函
+  - 银团贷款费用函
+classification_description: >
+  银团贷款前端文件是银团贷款项目组建阶段的文件集合，
+  主要包括委托书、承诺函、费用函、邀请函、条件清单、保密承诺函、
+  信息备忘录等，用于确定牵头安排、银团组建路径及信息披露边界。
+contract_description: >
+  适用于围绕银团贷款前端文件齐备性、主体适格、银团背景、银团贷款委托书、
+  银团贷款邀请函及附件、信息备忘录审阅与真实性声明等事项作出约定的文件文本。
+major_terms: >
+  前端文件是否齐备、合同主体是否适格、银团背景、银团贷款委托书、
+  银团贷款邀请函、备忘录是否经借款人或担保人审阅。
 classification_keywords:
-- 银团贷款
-- 委托书
-- 邀请函
-- 信息备忘录
-- 牵头行
-- 代理行
-- 银团组建
-- 利益冲突
-review_enabled: false
-risk_groups: []
+  - 银团贷款
+  - 委托书
+  - 邀请函
+  - 信息备忘录
+  - 牵头行
+  - 代理行
+  - 银团组建
+  - 利益冲突
+  - 条件清单
+  - 保密承诺函
+  - 包销
+  - 费用函
+review_enabled: true
+risk_groups:
+  - group_id: front_pack_and_parties
+    group_name: 文件齐备、主体与背景
+    risk_points:
+      - name: 前端文件是否齐备
+        review_focus: >
+          核查是否具备银协示范文本中的银团贷款委托书、银团贷款承诺函、
+          银团贷款费用函、银团贷款邀请函及其附件、信息备忘录等前端文件。
+      - name: 合同主体是否适格
+        review_focus: >
+          核查银团贷款的贷款银行主体是否为两家或两家以上银行，
+          不得仅为一家银行的两个或两个以上分支机构、村镇银行等不符合银团条件的安排。
+      - name: 银团背景
+        review_focus: >
+          核查牵头行和其他参加行是否与借款人存在利益关系，
+          特别关注是否存在沉没贷款和投资等利益冲突情形。
+  - group_id: mandate_and_invitation
+    group_name: 委托书与邀请函
+    risk_points:
+      - name: 银团贷款委托书
+        review_focus: >
+          核查牵头行是否在委托书中明确承诺条件属于全额包销、部分包销或尽最大努力推销中的哪一种，
+          并审查前端费用约定是否完整。
+      - name: 银团贷款邀请函
+        review_focus: >
+          核查邀请函是否附有贷款条件清单、保密承诺函等附件；
+          贷款条件清单应参照银团贷款合同审查标准，保密承诺函应参照保密合同审查标准。
+  - group_id: memorandum_review
+    group_name: 信息备忘录审阅
+    risk_points:
+      - name: 备忘录是否经借款人或担保人审阅
+        review_focus: >
+          核查信息备忘录是否经借款人或担保人审阅，
+          并由其签署对备忘录内容真实性、准确性负责的声明。

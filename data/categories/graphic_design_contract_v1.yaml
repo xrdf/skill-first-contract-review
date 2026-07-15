@@ -1,6 +1,6 @@
 category_id: graphic_design_contract
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 平面设计类合同
 aliases:
 - 平面设计类合同
@@ -18,5 +18,55 @@ classification_keywords:
 - 素材侵权
 - 著作权归属
 - 版式设计
-review_enabled: false
-risk_groups: []
+review_enabled: true
+risk_groups:
+  - group_id: requirements_and_delivery
+    group_name: 需求、工作计划与交付验收
+    risk_points:
+      - name: 需求说明条款
+        review_focus: >
+          核查合同正文或书面附件是否明确委托方的风格偏好、设计要求、设计目标及其他需求说明，
+          避免仅以“按甲方要求设计”等无法验收的概括性表述替代具体需求。
+      - name: 工作计划、交付成果与验收
+        review_focus: >
+          核查是否分阶段列明工作计划、各阶段工作内容和交付成果清单，
+          并明确每阶段的交付时间、修改时限、交付要求和验收标准。
+  - group_id: fees_and_work_requirements
+    group_name: 价格与工作要求
+    risk_points:
+      - name: 价格条款
+        review_focus: >
+          核查是否按工作计划设置分阶段付款节点及触发条件，并明确费用是否含税、
+          合同相对方纳税人类型、发票类型、开票信息及发票开具和传递时间。
+      - name: 工作要求
+        review_focus: >
+          核查是否约定受托方资历、是否允许分包或转包、设计所用素材来源及合规要求，
+          并明确不得侵犯第三方权利、违反广告法或包含具有严重争议内容。
+  - group_id: ip_confidentiality_and_notices
+    group_name: 知识产权、保密与通知
+    risk_points:
+      - name: 知识产权归属与保密约定
+        review_focus: >
+          核查是否明确著作权归属委托方、受托方署名权安排，
+          是否覆盖商业秘密、合同内容及沟通信息的保密义务，
+          并核查设计字体是否为委托方有权使用的正版字体。
+      - name: 通知条款
+        review_focus: >
+          核查是否明确双方联系人、手机、电子邮箱、通讯地址，
+          以及重要文件、成果交付和合同通知的书面或电子送达方式。
+      - name: 合同附件
+        review_focus: >
+          核查合同是否包含前期需求说明、工作计划、进度验收记录及其他相关附件，
+          并明确附件与正文的效力关系。
+  - group_id: liability_and_dispute
+    group_name: 违约责任与争议解决
+    risk_points:
+      - name: 违约责任
+        review_focus: >
+          核查是否覆盖未按时完成设计制作、设计稿件不符合质量要求、
+          设计成果侵犯著作权或存在其他违法违规风险等违约情形，
+          并明确修改、重做、退费、赔偿等补救措施和责任承担方式。
+      - name: 争议管辖
+        review_focus: >
+          核查争议解决和管辖约定是否有效、明确并符合交易实际，
+          一般宜约定为委托方住所地人民法院管辖。

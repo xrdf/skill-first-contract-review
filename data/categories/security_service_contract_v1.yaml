@@ -1,6 +1,6 @@
 category_id: security_service_contract
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 安保服务类合同
 aliases:
 - 安保服务类合同
@@ -18,5 +18,45 @@ classification_keywords:
 - 安保人员
 - 服务标准
 - 应急处置
-review_enabled: false
-risk_groups: []
+review_enabled: true
+risk_groups:
+  - group_id: qualification_and_service
+    group_name: 主体资质、服务内容与费用
+    risk_points:
+      - name: 签约主体合法性
+        review_focus: >
+          核查签约方是否为经营范围包含保安服务、安全技术等业务的法人或其他组织，
+          如资质与合同目的无法直接确认，应提示向当地公安部门或辖区派出所核实。
+      - name: 安保服务的内容
+        review_focus: >
+          核查日常服务时限、安保人员数量、年龄及素质要求、服务地点、工作职责、服务标准和考核要求是否明确，
+          并关注巡逻、值守、门卫、应急处置等具体服务内容是否可执行。
+      - name: 费用及支付
+        review_focus: >
+          核查服务费用总额、是否含税、服装及必要设备费用是否包含，
+          明确年度、半年度或季度付款方式、合法正规发票付款前置条件、委托方合理付款期限、开票信息及收款账户。
+  - group_id: parties_duties_and_liability
+    group_name: 双方权利义务与违约责任
+    risk_points:
+      - name: 委托方的权利义务
+        review_focus: >
+          核查委托方对安保人员的指导、监督、考核和调换不胜任人员的权利，
+          是否有权要求安保人员遵守委托方规章制度，并明确现场遭遇不法侵害时服务方及时处理的义务。
+      - name: 服务方的权利义务
+        review_focus: >
+          核查服务方是否承担服务期间安全措施、安全事件处理、风险提示和改进建议义务，
+          同时关注服务方收款权、委托方逾期付款责任及双方义务是否平衡明确。
+      - name: 违约责任
+        review_focus: >
+          核查违约金或责任金额是否具有可执行性，可结合合同金额合理约定，
+          并明确服务方人员造成委托方或第三方人身、财产损害时的赔偿责任及损害赔偿范围。
+  - group_id: change_termination_and_dispute
+    group_name: 合同变更、解除与争议解决
+    risk_points:
+      - name: 合同变更和解除
+        review_focus: >
+          核查服务方丧失签约主体资格、被撤销、查封、停产或发生违约且未按委托方要求补救更正时，
+          委托方是否享有单方解除权，并明确解除通知、人员撤场和费用结算安排。
+      - name: 争议管辖
+        review_focus: >
+          核查争议管辖约定是否有效并符合交易实际，一般宜选择委托方所在地人民法院诉讼。

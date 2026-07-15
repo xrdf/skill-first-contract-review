@@ -1,6 +1,6 @@
 category_id: digital_marketing_promotion_agreement
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 网络营销推广类合作协议
 aliases:
 - 网络营销推广类合作协议
@@ -19,5 +19,42 @@ classification_keywords:
 - 推广费用
 - 调研报告
 - 传播渠道
-review_enabled: false
-risk_groups: []
+review_enabled: true
+risk_groups:
+  - group_id: promotion_background_and_content
+    group_name: 推广背景、渠道与发布内容
+    risk_points:
+      - name: 网络营销推广广告发布背景
+        review_focus: >
+          核查推广合作方的粉丝量、日常活跃量、日浏览量、区域知名度及媒体渠道等基础情况，
+          并关注是否将渠道质量、账号影响力和日常运营数据作为合作选择或履约评价依据。
+      - name: 提供发布信息
+        review_focus: >
+          核查甲方提供样稿、乙方审核责任、策划文案起草审核定稿的分工，
+          以及发布信息需要调整时的提出、确认和修改流程；同时关注广告法合规审查责任是否明确。
+  - group_id: fees_effect_and_reporting
+    group_name: 费用、发布效果与调研报告
+    risk_points:
+      - name: 发布费用及支付
+        review_focus: >
+          核查发布费用、分期付款节点及支付条件是否明确，重点关注开始发布后支付比例、
+          发布期结束后的尾款支付是否以无违约和验收合格为前提，并明确含税、发票开具和传递事项。
+      - name: 发布效果的审查
+        review_focus: >
+          核查是否明确发布效果的指标、核实方式、验收标准和责任承担，
+          以及发布效果是否与付款、尾款支付或其他合同义务挂钩，避免仅约定“扩大影响力”等无法核验的目标。
+      - name: 发布后的调研报告
+        review_focus: >
+          核查乙方是否应在发布后提交社会影响力及反馈报告，明确报告内容、数据来源、
+          提交时间、交付形式，并要求乙方提出可供甲方参考的对策建议。
+  - group_id: change_suspension_and_liability
+    group_name: 变更、中止与违约责任
+    risk_points:
+      - name: 变更及中止
+        review_focus: >
+          核查因甲方原因调整方案、变更发布内容以及因项目性质暂停发布时的权利、通知方式、
+          已发生费用处理、恢复发布机制和双方配合义务，避免中止权与费用结算、已发布内容责任脱节。
+      - name: 约束违约责任
+        review_focus: >
+          核查未达到发布效果、未按约定媒体渠道或时间点发布、页面内容不符合要求等违约责任，
+          并明确乙方应提交页面截图、页面链接、后台评价信息等验收证据，验收不符合时的整改、补发、退款或赔偿责任。

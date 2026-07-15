@@ -1,6 +1,6 @@
 category_id: labor_outsourcing_contract
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 劳务外包合同
 aliases:
 - 劳务外包合同
@@ -18,5 +18,53 @@ classification_keywords:
 - 项目外包
 - 用工管理
 - 外包资质
-review_enabled: false
-risk_groups: []
+review_enabled: true
+risk_groups:
+  - group_id: qualification_scope_and_settlement
+    group_name: 资质、外包标的与结算
+    risk_points:
+      - name: 外包公司的资质
+        review_focus: >
+          核查签约主体是否具备劳务外包业务资质及完成外包项目所需的专项资质，
+          并关注主体经营范围、履约能力与外包业务是否匹配。
+      - name: 外包业务的标的
+        review_focus: >
+          核查合同标的是否为明确的项目或服务成果，而不是某一工种、人员或岗位，
+          避免合同实质被认定为劳务派遣或直接用工安排。
+      - name: 是否明确外包质量评判标准
+        review_focus: >
+          核查是否约定外包项目或服务质量条款，避免“服务优质”等模糊表述，
+          并明确可执行的量化或评判标准，以及质量结果与服务费支付的挂钩方式。
+      - name: 劳务外包的结算方式
+        review_focus: >
+          核查费用是否以工作质量、工作数量或服务成果完成情况作为结算标准，
+          而不是以外包人员数量、出勤人数或人力成本作为主要结算依据。
+  - group_id: labor_management_and_acceptance
+    group_name: 劳动者管理、验收与责任
+    risk_points:
+      - name: 是否明确外包公司对劳动者进行管理
+        review_focus: >
+          核查外包公司是否独立承担劳动管理、考勤、奖惩、待遇、辞退等决定和执行职责，
+          委托方仅保留业务成果和服务质量方面的建议或监督权；并明确劳动合同、社保、公积金、薪酬和用工风险由外包公司承担。
+      - name: 是否明确检验、验收标准
+        review_focus: >
+          核查是否明确项目或服务验收、检验标准，工作记录、工作量、结算金额的核对方式，
+          以及是否将工作记录、验收标准、结算文件或函件模板作为合同附件并留存沟通证据。
+      - name: 是否明确外包人员的劳动纠纷问题
+        review_focus: >
+          核查劳动者的劳动保护、工作安全、生病、事故、伤残、死亡和劳动纠纷等责任是否由外包公司承担，
+          并明确委托方不承担或因外包公司原因受损时的赔偿责任。
+  - group_id: default_confidentiality_and_dispute
+    group_name: 违约、保密与争议解决
+    risk_points:
+      - name: 是否明确违约责任承担方式
+        review_focus: >
+          核查外包质量问题、未及时整改、客户投诉经核实属实等违约情形，
+          是否明确违约金、整改、赔偿等责任承担方式及计算标准。
+      - name: 是否约定保密条款和禁止性规定
+        review_focus: >
+          核查外包公司及其人员是否承担对因服务获悉的委托方信息的保密义务，
+          并明确服务期间的禁止事项、信息使用边界和泄密责任。
+      - name: 争议管辖
+        review_focus: >
+          核查争议管辖约定是否有效并符合交易实际，一般宜约定为合同履行地人民法院。

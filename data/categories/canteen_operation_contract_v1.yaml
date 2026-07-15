@@ -1,6 +1,6 @@
 category_id: canteen_operation_contract
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 食堂承包类合同
 aliases:
 - 食堂承包类合同
@@ -18,5 +18,39 @@ classification_keywords:
 - 用餐时间
 - 承包期限
 - 考核机制
-review_enabled: false
-risk_groups: []
+review_enabled: true
+risk_groups:
+  - group_id: qualification_and_service
+    group_name: 资质、供餐与监督
+    risk_points:
+      - name: 承包商主体是否适格
+        review_focus: >
+          核查承包商是否具备从事食品经营服务所需的资质、许可或备案，
+          并核查食堂工作人员是否具备有效健康证及年度体检安排。
+      - name: 提供服务条款
+        review_focus: >
+          核查餐费标准、荤素搭配、份量、菜式、用餐时间和供餐责任是否明确；
+          对未及时供餐、停工停电导致停餐或延误，应明确替代供餐和应急处理机制及违约责任。
+      - name: 监督条款
+        review_focus: >
+          核查是否通过原料采购和选取、工作人员规范操作、食品留样、卫生记录等安排，
+          赋予委托方对食堂运营过程进行监督、检查和提出整改要求的权利。
+  - group_id: safety_evaluation_and_settlement
+    group_name: 安全、评价与费用结算
+    risk_points:
+      - name: 安全条款
+        review_focus: >
+          核查是否明确消防安全、食品安全、用电用气、设备操作、食品卫生和事故应急等责任，
+          并明确安全事故的报告、处置、风险划分和责任承担。
+      - name: 承包商评价条款
+        review_focus: >
+          核查是否约定定期员工满意度调查、食品卫生安全和服务质量监督、投诉及限期整改机制，
+          并明确委托方对不良人员提出更换及对服务不合格承包商提前解除的权利。
+      - name: 承包期限及结算方式等
+        review_focus: >
+          核查承包期限、费用结算方式、承包费用范围及人员服务费用等项目是否明确，
+          并关注服务质量评价、考核分数是否与费用支付挂钩及结算规则是否可执行。
+      - name: 承包风险条款是否明确
+        review_focus: >
+          核查食品卫生、食品安全、消防安全、承包人员工伤及其他运营风险的责任主体、
+          风险划分、安全事故责任和赔偿承担是否明确完整。

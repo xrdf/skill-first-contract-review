@@ -1,22 +1,68 @@
 category_id: quality_guarantee
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 质量保函
 aliases:
-- 质量保函
-- 履约质量保证函
-- 质量保证函
-classification_description: 质量保函是银行应申请人请求向受益人出具的担保文件，承诺在货物或服务质量不符合主合同约定时，于保函金额范围内承担赔付责任。
-contract_description: 质量保函是银行应申请人请求向受益人出具的担保文件，承诺在货物或服务质量不符合主合同约定时，于保函金额范围内承担赔付责任。
-major_terms: 保函基本信息、赔付条件、转让限制、有效期、担保责任解除、争议管辖。
+  - 质量保函
+  - 履约质量保证函
+  - 质量保证函
+  - 质量担保函
+classification_description: >
+  质量保函是银行应申请人请求向受益人出具的独立担保文件，
+  承诺在货物或服务质量不符合主合同约定且卖方未按约履行更换、维修或补救义务时，
+  于保函金额范围内承担赔付责任。
+contract_description: >
+  适用于围绕受益人、买方、主合同名称及编号、最高赔付金额、赔付条件、转让限制、
+  有效期、担保责任解除及争议解决等事项作出约定的质量保函文本。
+major_terms: >
+  保函基本信息、赔付条件、转让、有效期、担保责任解除、争议管辖。
 classification_keywords:
-- 质量保函
-- 受益人
-- 申请人
-- 货物质量
-- 维修
-- 更换
-- 赔付责任
-- 保函金额
-review_enabled: false
-risk_groups: []
+  - 质量保函
+  - 质量保证函
+  - 受益人
+  - 买方
+  - 主合同
+  - 货物质量
+  - 服务质量
+  - 更换
+  - 维修
+  - 补救措施
+  - 书面索赔通知
+  - 保函金额
+  - 最高金额
+review_enabled: true
+risk_groups:
+  - group_id: quality_guarantee_basic_and_payment
+    group_name: 基本信息与赔付条件
+    risk_points:
+      - name: 保函基本信息
+        review_focus: >
+          核对受益人名称、买方名称、主合同名称及编号是否准确完整，
+          并重点关注保函最高金额上限是否明确且可执行。
+      - name: 赔付条件
+        review_focus: >
+          核查赔付条件是否明确，包括货物或服务质量不符合主合同约定，
+          且卖方不按主合同约定予以更换、维修或其他补救措施；
+          银行是否在收到受益人的书面索赔通知及相应证明材料后付款，
+          赔付时间及赔付总额上限是否明确。
+  - group_id: quality_guarantee_transfer_and_term
+    group_name: 转让、期限与责任解除
+    risk_points:
+      - name: 转让
+        review_focus: >
+          核查是否明确约定保函不得转让，且银行对受益人以外的任何组织或个人不承担担保责任。
+      - name: 有效期
+        review_focus: >
+          核查保函是否明确约定自开立之日起生效并写明具体到期日，
+          同时强调索赔通知必须在有效期内送达银行。
+      - name: 担保责任解除
+        review_focus: >
+          核查是否明确约定卖方按约履行合同义务，或保函超过有效期，
+          或银行担保义务履行完毕时，保函即失效。
+  - group_id: quality_guarantee_dispute
+    group_name: 争议解决
+    risk_points:
+      - name: 争议管辖
+        review_focus: >
+          核查争议解决条款是否明确、有效且符合银行立场，
+          一般应优先约定由银行所在地人民法院管辖。

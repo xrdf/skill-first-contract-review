@@ -13,5 +13,16 @@ source .venv/bin/activate
 
 HOST="$(grep '^APP_HOST=' .env | cut -d '=' -f 2-)"
 PORT="$(grep '^APP_PORT=' .env | cut -d '=' -f 2-)"
+RELOAD="$(grep '^APP_RELOAD=' .env | cut -d '=' -f 2- || true)"
 
-exec uvicorn app.main:app --reload --host "${HOST:-127.0.0.1}" --port "${PORT:-8000}"
+UVICORN_ARGS=(
+  app.main:app
+  --host "${HOST:-127.0.0.1}"
+  --port "${PORT:-8000}"
+)
+
+if [ "${RELOAD:-false}" = "true" ]; then
+  UVICORN_ARGS+=(--reload)
+fi
+
+exec uvicorn "${UVICORN_ARGS[@]}"

@@ -1,22 +1,63 @@
 category_id: bid_bond
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 投标保函
 aliases:
-- 投标保函
-- 投标保证函
-- 投标担保函
-classification_description: 投标保函是不可撤销的独立保函，独立于招标文件、投标文件及其他协议，开立人仅依据保函载明条件处理索赔请求。
-contract_description: 投标保函是不可撤销的独立保函，独立于招标文件、投标文件及其他协议，开立人仅依据保函载明条件处理索赔请求。
-major_terms: 保函基本信息、赔付条件、转让限制、有效期、担保责任解除、争议管辖、生效条款、其他约定。
+  - 投标保函
+  - 投标保证函
+  - 投标担保函
+  - 投标保证保函
+classification_description: >
+  投标保函是投标人为参与招标项目投标而由银行等开立人向受益人出具的独立保函，
+  用于保障投标人在中标后签约等环节履行投标承诺，开立人通常仅依据保函条款处理索赔请求。
+contract_description: >
+  适用于围绕投标人、受益人、项目名称、赔付条件、最高赔付金额、有效期、担保责任解除、
+  转让限制和争议解决等事项作出约定的投标保函文本。
+major_terms: >
+  保函基本信息、赔付条件、转让、有效期、担保责任解除、争议管辖。
 classification_keywords:
-- 投标人
-- 招标人
-- 投标保函
-- 不可撤销
-- 赔付条件
-- 担保责任解除
-- 有效期
-- 投标文件
-review_enabled: false
-risk_groups: []
+  - 投标保函
+  - 投标保证函
+  - 投标担保函
+  - 投标人
+  - 招标人
+  - 受益人
+  - 中标通知书
+  - 书面索赔通知
+  - 最高金额
+  - 有效期
+  - 担保责任解除
+review_enabled: true
+risk_groups:
+  - group_id: bid_bond_basic_and_payment
+    group_name: 基本信息与赔付条件
+    risk_points:
+      - name: 保函基本信息
+        review_focus: >
+          核对受益人名称、投标人名称、项目名称是否准确完整，
+          并重点关注保函最高金额上限是否明确且可执行。
+      - name: 赔付条件
+        review_focus: >
+          核查赔付条件是否明确，包括投标人在收到受益人发出的中标通知书后未与受益人签订合同、
+          银行收到受益人的书面索赔通知及相应证明材料、赔付时间，以及赔付总额不得超过保函金额上限。
+  - group_id: bid_bond_transfer_and_term
+    group_name: 转让、期限与责任解除
+    risk_points:
+      - name: 转让
+        review_focus: >
+          核查是否明确约定保函不得转让，且银行对受益人以外的任何组织或个人不承担担保责任。
+      - name: 有效期
+        review_focus: >
+          核查保函是否明确约定自开立之日起生效并写明具体到期日，
+          同时强调索赔通知必须在有效期内送达银行。
+      - name: 担保责任解除
+        review_focus: >
+          核查是否明确约定投标人中标后按约与受益人签订合同，
+          或保函超过有效期，或银行担保义务履行完毕时，保函即失效。
+  - group_id: bid_bond_dispute
+    group_name: 争议解决
+    risk_points:
+      - name: 争议管辖
+        review_focus: >
+          核查争议解决条款是否明确、有效且符合银行立场，
+          一般应优先约定由银行所在地人民法院管辖。

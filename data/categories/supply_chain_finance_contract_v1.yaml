@@ -1,22 +1,87 @@
 category_id: supply_chain_finance_contract
 version: v1
-skill_version: v0
+skill_version: v1
 category_name: 供应链金融合同
 aliases:
-- 供应链金融合同
-- 供应链融资合同
-- 供应链合作协议
-classification_description: 供应链金融合同是围绕核心企业、上游供应商、下游经销商及金融机构之间的融资、结算、回款控制和风险缓释安排所签订的协议。
-contract_description: 供应链金融合同是围绕核心企业、上游供应商、下游经销商及金融机构之间的融资、结算、回款控制和风险缓释安排所签订的协议。
-major_terms: 参与主体、基础交易关系、融资安排、付款与回款路径、应收账款或存货控制、担保增信、违约责任、信息披露、争议解决。
+  - 供应链金融合同
+  - 供应链融资合同
+  - 供应链合作协议
+  - 供应链融资合作协议
+classification_description: >
+  供应链金融合同是围绕核心企业、融资人、监管人及银行之间的融资安排、货物监管、
+  回款控制、差额补足及风险缓释机制所签订的协议，常见于存货质押、预付款融资、
+  采购融资等供应链金融业务场景。
+contract_description: >
+  适用于围绕核心企业资质、融资合同要素、融资额度使用、货物发送接收确认、
+  还款及提货、货物监管、质押货物处置、差额补足责任、单据交付及争议管辖等事项
+  作出约定的供应链金融合同文本。
+major_terms: >
+  核心企业资质、融资合同要素、融资额度使用、货物发送接收确认、还款及提货、
+  货物监管、质押货物的处置、差额补足责任的承担、单据交付、争议管辖。
 classification_keywords:
-- 供应链金融
-- 核心企业
-- 上游供应商
-- 下游经销商
-- 回款路径
-- 增信
-- 仓单
-- 应收账款
-review_enabled: false
-risk_groups: []
+  - 供应链金融
+  - 核心企业
+  - 融资人
+  - 差额补足
+  - 监管仓库
+  - 货物监管
+  - 质押货物
+  - 提货
+  - 网银交互
+  - 发货指令
+  - 回款路径
+  - 仓单
+review_enabled: true
+risk_groups:
+  - group_id: qualification_and_financing
+    group_name: 核心主体与融资安排
+    risk_points:
+      - name: 核心企业资质
+        review_focus: >
+          核查签约主体中的核心企业是否具备履约能力，
+          尤其是协调上下游客户及承担差额补足责任的能力。
+      - name: 融资合同要素
+        review_focus: >
+          核查是否明确供应链合同对应的融资合同，包括签订时间、合同编号、融资金额，
+          以及对应的担保合同。
+      - name: 融资额度使用
+        review_focus: >
+          核查额度使用所需资料是否明确，包括基础贸易合同信息、自筹资金到账信息等；
+          如系统支持，还应审查是否约定通过企业网银交互，并明确银行可以系统记录为准、
+          无需另行核实。
+  - group_id: goods_flow_and_supervision
+    group_name: 货物流转与监管安排
+    risk_points:
+      - name: 货物发送接收确认
+        review_focus: >
+          核查是否约定核心企业收款后按约定时间发货至约定地点，否则退还融资资金；
+          并约定货物到达监管仓库后由监管人验收入库、核心企业将质权转移给融资人。
+      - name: 还款及提货
+        review_focus: >
+          核查是否明确融资人归还部分贷款本息后领取对应货物的流程，
+          以及监管人对多发、漏发、错发、擅自发货等与发货指令不符行为承担责任。
+      - name: 货物监管
+        review_focus: >
+          核查监管人是否承诺监管仓库权属无瑕疵，并明确监管责任、
+          安全防护、接受检查义务，以及无条件放弃货物留置权。
+      - name: 质押货物的处置
+        review_focus: >
+          核查是否约定融资人违约时由核心企业处置质押货物，
+          处置所得款项银行享有优先受偿权。
+  - group_id: supplementation_and_delivery
+    group_name: 差额补足与单据交付
+    risk_points:
+      - name: 差额补足责任的承担
+        review_focus: >
+          核查是否约定核心企业在收到银行通知后立即承担无条件差额补足责任，
+          并明确差额补足责任的期间、范围、触发情形及银行对核心企业账户的扣划权。
+      - name: 单据交付
+        review_focus: >
+          核查是否明确各类清单、单据的交付时间与交付方式。
+  - group_id: dispute_resolution
+    group_name: 争议解决
+    risk_points:
+      - name: 争议管辖
+        review_focus: >
+          核查是否优先约定由银行所在地人民法院管辖，
+          并符合苏州农商银行的争议解决便利性要求。
